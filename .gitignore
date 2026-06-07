@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+.next/
+**/.next/
+out/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Generated files
+backend/src/generated/prisma/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Large local archives
+*.zip
+*.tar
+*.tar.gz
+
+# Reference-only design export
+dev-hook-design-brief (1)/
+
+# v0 / Vercel local files
+.vercel/
+.snowflake/
+.v0-trash/
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
